@@ -651,7 +651,6 @@
   * [Powershell port scanner](development/ad-ps-commands/powershell-port-scanner.md)
   * [Set service recovery options in powershell](development/ad-ps-commands/set-service-recovery-options-in-powershell.md)
   * [Powershell Gallery](development/ad-ps-commands/powershell-gallery.md)
-  * [Basic Powershell commands](development/ad-ps-commands/basic-powershell-commands.md)
   * [Push notification Windows ps1](development/ad-ps-commands/push-notification-windows-ps1.md)
   * [Run app with Admin creds through powershell](development/ad-ps-commands/run-app-with-admin-creds-through-powershell.md)
   * [Powershell Auditing Commands](development/ad-ps-commands/powershell-auditing-commands.md)

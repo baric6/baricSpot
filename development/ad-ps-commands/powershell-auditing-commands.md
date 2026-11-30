@@ -66,18 +66,18 @@ Get-ItemProperty -Path "HKLM:\Software\Microsoft\Windows\CurrentVersion\Uninstal
 
 #### Uninstall a program
 
-```
+```powershell
 Get-WmiObject Win32_Product | Where-Object { $_.Name -like "*Wazuh*" } | ForEach-Object { $_.Uninstall() }
 ```
 
 #### List installed apps
 
-```
+```powershell
 Get-WmiObject Win32_Product | Select-Object Name, Version
 ```
 
 #### Check if a program is still installed
 
-```
+```powershell
 Get-WmiObject Win32_Product | Where-Object { $_.Name -like "*Wazuh*" } | Select-Object Name, Version
 ```
