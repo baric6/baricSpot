@@ -986,6 +986,7 @@
   * [Make Personal tokens for use in your programs](development/github/make-personal-tokens-for-use-in-your-programs.md)
   * [OpenSauced github repository finder](development/github/opensauced-github-repository-finder.md)
   * [Git Commands](development/github/git-commands.md)
+  * [VSCode online editor connected to github](development/github/vscode-online-editor-connected-to-github.md)
 * [Gaming](development/gaming/README.md)
   * [OpenEmu](development/gaming/openemu.md)
   * [Ryujinx Switch Emulator](development/gaming/ryujinx-switch-emulator.md)
