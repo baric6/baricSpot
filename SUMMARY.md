@@ -1088,6 +1088,7 @@
     * [Add an email as a proxy address](it-help/windows/sysadmin/add-an-email-as-a-proxy-address.md)
     * [RDP - Server Cert failure changeing the RDP to "Connect and dont warn me" then fails](it-help/windows/sysadmin/rdp-server-cert-failure-changeing-the-rdp-to-connect-and-dont-warn-me-then-fails.md)
     * [Updating job titles in 365](it-help/windows/sysadmin/updating-job-titles-in-365.md)
+    * [AD Users and computers add a email alias / proxy Email to a users account](it-help/windows/sysadmin/ad-users-and-computers-add-a-email-alias-proxy-email-to-a-users-account.md)
   * [Office Product](it-help/windows/office-product/README.md)
     * [Excel](it-help/windows/office-product/excel/README.md)
       * [Excel Developer Tab in ribbon](it-help/windows/office-product/excel/excel-developer-tab-in-ribbon.md)
