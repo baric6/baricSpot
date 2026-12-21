@@ -15,7 +15,7 @@ Config File
 Navigate to the location of the above files easier if they are in the same folder
 
 ```
-Sysmon64.exe -accepteula -i sysmonconfig-export.xml
+.\Sysmon64.exe -accepteula -i sysmonconfig-export.xml
 ```
 
 To check if the service is running
