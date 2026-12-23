@@ -1056,6 +1056,7 @@
       * [YubiKey for authentication into Duo for Windows Logon](it-help/windows/sysadmin/duo/yubikey-for-authentication-into-duo-for-windows-logon.md)
       * [Duo Single Sign-On for Microsoft 365](it-help/windows/sysadmin/duo/duo-single-sign-on-for-microsoft-365.md)
       * [Duo Two-Factor Authentication for Microsoft Entra ID External MFA](it-help/windows/sysadmin/duo/duo-two-factor-authentication-for-microsoft-entra-id-external-mfa.md)
+      * [Pushing DUO Desktop to users that don't use MFA for accounts](it-help/windows/sysadmin/duo/pushing-duo-desktop-to-users-that-dont-use-mfa-for-accounts.md)
     * [Export OneDrive usage report in Microsoft 365](it-help/windows/sysadmin/export-onedrive-usage-report-in-microsoft-365.md)
     * [How to Configure High Volume Email in Microsoft 365](it-help/windows/sysadmin/how-to-configure-high-volume-email-in-microsoft-365.md)
     * [Monitor connected remote clients for activity and status](it-help/windows/sysadmin/monitor-connected-remote-clients-for-activity-and-status.md)
